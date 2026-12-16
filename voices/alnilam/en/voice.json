@@ -1,0 +1,16 @@
+{
+  "voice": "alnilam",
+  "name": "Alnilam",
+  "language": "en-US",
+  "gender": "male",
+  "description": "A confident and firm voice of an adult man, lower-medium pitch.",
+  "median_f0_hz": 119,
+  "reference": "voices/alnilam/en/reference.flac",
+  "reference_text": "voices/alnilam/en/reference.txt",
+  "emotions": {
+    "fear": 0.471,
+    "joy": 0.448,
+    "sadness": 0.547,
+    "tenderness": 0.51
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "voice": "algieba",
+  "name": "Algieba",
+  "language": "en-US",
+  "gender": "male",
+  "description": "A smooth and flowing voice of an adult man, low pitch.",
+  "median_f0_hz": 104,
+  "reference": "voices/algieba/en/reference.flac",
+  "reference_text": "voices/algieba/en/reference.txt",
+  "emotions": {
+    "anger": 0.282
+  }
+}

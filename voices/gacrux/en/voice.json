@@ -1,0 +1,16 @@
+{
+  "voice": "gacrux",
+  "name": "Gacrux",
+  "language": "en-US",
+  "gender": "female",
+  "description": "A mature and steady voice of an adult woman, medium pitch.",
+  "median_f0_hz": 185,
+  "reference": "voices/gacrux/en/reference.flac",
+  "reference_text": "voices/gacrux/en/reference.txt",
+  "emotions": {
+    "anger": 0.389,
+    "fear": 0.501,
+    "joy": 0.33,
+    "tenderness": 0.645
+  }
+}

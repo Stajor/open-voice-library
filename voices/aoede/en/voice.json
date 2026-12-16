@@ -1,0 +1,14 @@
+{
+  "voice": "aoede",
+  "name": "Aoede",
+  "language": "en-US",
+  "gender": "female",
+  "description": "A relaxed, natural, breezy voice of an adult woman, medium pitch.",
+  "median_f0_hz": 207,
+  "reference": "voices/aoede/en/reference.flac",
+  "reference_text": "voices/aoede/en/reference.txt",
+  "emotions": {
+    "anger": 0.383,
+    "tenderness": 0.532
+  }
+}

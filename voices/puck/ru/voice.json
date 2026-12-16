@@ -1,0 +1,14 @@
+{
+  "voice": "puck",
+  "name": "Puck",
+  "language": "ru-RU",
+  "gender": "male",
+  "description": "An upbeat and lively voice of an adult man, medium pitch.",
+  "median_f0_hz": 121,
+  "reference": "voices/puck/ru/reference.flac",
+  "reference_text": "voices/puck/ru/reference.txt",
+  "emotions": {
+    "sadness": 0.511,
+    "tenderness": 0.451
+  }
+}

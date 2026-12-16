@@ -1,0 +1,14 @@
+{
+  "voice": "achird",
+  "name": "Achird",
+  "language": "en-US",
+  "gender": "male",
+  "description": "A friendly and kind voice of an adult man, lower-medium pitch.",
+  "median_f0_hz": 130,
+  "reference": "voices/achird/en/reference.flac",
+  "reference_text": "voices/achird/en/reference.txt",
+  "emotions": {
+    "anger": 0.522,
+    "fear": 0.528
+  }
+}

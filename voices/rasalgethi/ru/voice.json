@@ -1,0 +1,13 @@
+{
+  "voice": "rasalgethi",
+  "name": "Rasalgethi",
+  "language": "ru-RU",
+  "gender": "male",
+  "description": "A professional narrator, informative voice of an adult man, medium pitch.",
+  "median_f0_hz": 128,
+  "reference": "voices/rasalgethi/ru/reference.flac",
+  "reference_text": "voices/rasalgethi/ru/reference.txt",
+  "emotions": {
+    "tenderness": 0.51
+  }
+}

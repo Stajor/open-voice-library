@@ -1,0 +1,14 @@
+{
+  "voice": "schedar",
+  "name": "Schedar",
+  "language": "en-US",
+  "gender": "male",
+  "description": "An even and steady voice of an adult man, lower-medium pitch.",
+  "median_f0_hz": 125,
+  "reference": "voices/schedar/en/reference.flac",
+  "reference_text": "voices/schedar/en/reference.txt",
+  "emotions": {
+    "anger": 0.307,
+    "joy": 0.303
+  }
+}

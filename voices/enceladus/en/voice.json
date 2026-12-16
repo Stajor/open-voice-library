@@ -1,0 +1,15 @@
+{
+  "voice": "enceladus",
+  "name": "Enceladus",
+  "language": "en-US",
+  "gender": "male",
+  "description": "A soft and breathy voice of an adult man, low pitch.",
+  "median_f0_hz": 104,
+  "reference": "voices/enceladus/en/reference.flac",
+  "reference_text": "voices/enceladus/en/reference.txt",
+  "emotions": {
+    "anger": 0.272,
+    "fear": 0.461,
+    "joy": 0.329
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "voice": "orus",
+  "name": "Orus",
+  "language": "en-US",
+  "gender": "male",
+  "description": "A calm and firm voice of an adult man, lower-medium pitch.",
+  "median_f0_hz": 105,
+  "reference": "voices/orus/en/reference.flac",
+  "reference_text": "voices/orus/en/reference.txt",
+  "emotions": {}
+}

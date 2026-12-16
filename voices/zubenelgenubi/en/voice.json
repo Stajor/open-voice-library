@@ -1,0 +1,14 @@
+{
+  "voice": "zubenelgenubi",
+  "name": "Zubenelgenubi",
+  "language": "en-US",
+  "gender": "male",
+  "description": "A casual and relaxed voice of an adult man, lower-medium pitch.",
+  "median_f0_hz": 103,
+  "reference": "voices/zubenelgenubi/en/reference.flac",
+  "reference_text": "voices/zubenelgenubi/en/reference.txt",
+  "emotions": {
+    "anger": 0.258,
+    "joy": 0.326
+  }
+}

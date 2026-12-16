@@ -1,0 +1,15 @@
+{
+  "voice": "callirrhoe",
+  "name": "Callirrhoe",
+  "language": "en-US",
+  "gender": "female",
+  "description": "A friendly and easy-going voice of an adult woman, medium pitch.",
+  "median_f0_hz": 200,
+  "reference": "voices/callirrhoe/en/reference.flac",
+  "reference_text": "voices/callirrhoe/en/reference.txt",
+  "emotions": {
+    "anger": 0.412,
+    "fear": 0.455,
+    "tenderness": 0.527
+  }
+}

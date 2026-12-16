@@ -1,0 +1,15 @@
+{
+  "voice": "despina",
+  "name": "Despina",
+  "language": "en-US",
+  "gender": "female",
+  "description": "A smooth and gentle voice of an adult woman, medium pitch.",
+  "median_f0_hz": 183,
+  "reference": "voices/despina/en/reference.flac",
+  "reference_text": "voices/despina/en/reference.txt",
+  "emotions": {
+    "anger": 0.338,
+    "fear": 0.504,
+    "tenderness": 0.619
+  }
+}

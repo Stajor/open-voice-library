@@ -1,0 +1,871 @@
+[
+  {
+    "voice": "achernar",
+    "name": "Achernar",
+    "language": "ru-RU",
+    "gender": "female",
+    "description": "A soft and warm voice of an adult woman, high pitch.",
+    "median_f0_hz": 286,
+    "reference": "voices/achernar/ru/reference.flac",
+    "reference_text": "voices/achernar/ru/reference.txt",
+    "emotions": {
+      "fear": 0.512,
+      "joy": 0.578,
+      "sadness": 0.485,
+      "tenderness": 0.654
+    }
+  },
+  {
+    "voice": "achernar",
+    "name": "Achernar",
+    "language": "en-US",
+    "gender": "female",
+    "description": "A soft and warm voice of an adult woman, high pitch.",
+    "median_f0_hz": 273,
+    "reference": "voices/achernar/en/reference.flac",
+    "reference_text": "voices/achernar/en/reference.txt",
+    "emotions": {
+      "anger": 0.418,
+      "fear": 0.527,
+      "joy": 0.587,
+      "sadness": 0.617,
+      "tenderness": 0.468
+    }
+  },
+  {
+    "voice": "achird",
+    "name": "Achird",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A friendly and kind voice of an adult man, lower-medium pitch.",
+    "median_f0_hz": 92,
+    "reference": "voices/achird/ru/reference.flac",
+    "reference_text": "voices/achird/ru/reference.txt",
+    "emotions": {
+      "anger": 0.263,
+      "joy": 0.308,
+      "tenderness": 0.572
+    }
+  },
+  {
+    "voice": "achird",
+    "name": "Achird",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A friendly and kind voice of an adult man, lower-medium pitch.",
+    "median_f0_hz": 130,
+    "reference": "voices/achird/en/reference.flac",
+    "reference_text": "voices/achird/en/reference.txt",
+    "emotions": {
+      "anger": 0.522,
+      "fear": 0.528
+    }
+  },
+  {
+    "voice": "algenib",
+    "name": "Algenib",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A gravelly and textured voice of an adult man, low pitch.",
+    "median_f0_hz": 90,
+    "reference": "voices/algenib/ru/reference.flac",
+    "reference_text": "voices/algenib/ru/reference.txt",
+    "emotions": {
+      "anger": 0.27,
+      "sadness": 0.535
+    }
+  },
+  {
+    "voice": "algenib",
+    "name": "Algenib",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A gravelly and textured voice of an adult man, low pitch.",
+    "median_f0_hz": 114,
+    "reference": "voices/algenib/en/reference.flac",
+    "reference_text": "voices/algenib/en/reference.txt",
+    "emotions": {
+      "anger": 0.276,
+      "joy": 0.32
+    }
+  },
+  {
+    "voice": "algieba",
+    "name": "Algieba",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A smooth and flowing voice of an adult man, low pitch.",
+    "median_f0_hz": 88,
+    "reference": "voices/algieba/ru/reference.flac",
+    "reference_text": "voices/algieba/ru/reference.txt",
+    "emotions": {
+      "anger": 0.326,
+      "joy": 0.303,
+      "sadness": 0.511,
+      "tenderness": 0.555
+    }
+  },
+  {
+    "voice": "algieba",
+    "name": "Algieba",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A smooth and flowing voice of an adult man, low pitch.",
+    "median_f0_hz": 104,
+    "reference": "voices/algieba/en/reference.flac",
+    "reference_text": "voices/algieba/en/reference.txt",
+    "emotions": {
+      "anger": 0.282
+    }
+  },
+  {
+    "voice": "alnilam",
+    "name": "Alnilam",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A confident and firm voice of an adult man, lower-medium pitch.",
+    "median_f0_hz": 142,
+    "reference": "voices/alnilam/ru/reference.flac",
+    "reference_text": "voices/alnilam/ru/reference.txt",
+    "emotions": {
+      "anger": 0.479,
+      "fear": 0.471,
+      "joy": 0.382,
+      "tenderness": 0.511
+    }
+  },
+  {
+    "voice": "alnilam",
+    "name": "Alnilam",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A confident and firm voice of an adult man, lower-medium pitch.",
+    "median_f0_hz": 119,
+    "reference": "voices/alnilam/en/reference.flac",
+    "reference_text": "voices/alnilam/en/reference.txt",
+    "emotions": {
+      "fear": 0.471,
+      "joy": 0.448,
+      "sadness": 0.547,
+      "tenderness": 0.51
+    }
+  },
+  {
+    "voice": "aoede",
+    "name": "Aoede",
+    "language": "ru-RU",
+    "gender": "female",
+    "description": "A relaxed, natural, breezy voice of an adult woman, medium pitch.",
+    "median_f0_hz": 220,
+    "reference": "voices/aoede/ru/reference.flac",
+    "reference_text": "voices/aoede/ru/reference.txt",
+    "emotions": {
+      "anger": 0.251,
+      "fear": 0.478,
+      "sadness": 0.627,
+      "tenderness": 0.515
+    }
+  },
+  {
+    "voice": "aoede",
+    "name": "Aoede",
+    "language": "en-US",
+    "gender": "female",
+    "description": "A relaxed, natural, breezy voice of an adult woman, medium pitch.",
+    "median_f0_hz": 207,
+    "reference": "voices/aoede/en/reference.flac",
+    "reference_text": "voices/aoede/en/reference.txt",
+    "emotions": {
+      "anger": 0.383,
+      "tenderness": 0.532
+    }
+  },
+  {
+    "voice": "autonoe",
+    "name": "Autonoe",
+    "language": "ru-RU",
+    "gender": "female",
+    "description": "A bright and cheerful voice of an adult woman, medium pitch.",
+    "median_f0_hz": 273,
+    "reference": "voices/autonoe/ru/reference.flac",
+    "reference_text": "voices/autonoe/ru/reference.txt",
+    "emotions": {
+      "anger": 0.306,
+      "fear": 0.531,
+      "joy": 0.516,
+      "sadness": 0.554,
+      "tenderness": 0.582
+    }
+  },
+  {
+    "voice": "autonoe",
+    "name": "Autonoe",
+    "language": "en-US",
+    "gender": "female",
+    "description": "A bright and cheerful voice of an adult woman, medium pitch.",
+    "median_f0_hz": 271,
+    "reference": "voices/autonoe/en/reference.flac",
+    "reference_text": "voices/autonoe/en/reference.txt",
+    "emotions": {
+      "anger": 0.578,
+      "fear": 0.533,
+      "joy": 0.502,
+      "tenderness": 0.737
+    }
+  },
+  {
+    "voice": "callirrhoe",
+    "name": "Callirrhoe",
+    "language": "ru-RU",
+    "gender": "female",
+    "description": "A friendly and easy-going voice of an adult woman, medium pitch.",
+    "median_f0_hz": 226,
+    "reference": "voices/callirrhoe/ru/reference.flac",
+    "reference_text": "voices/callirrhoe/ru/reference.txt",
+    "emotions": {
+      "anger": 0.44,
+      "joy": 0.432,
+      "tenderness": 0.666
+    }
+  },
+  {
+    "voice": "callirrhoe",
+    "name": "Callirrhoe",
+    "language": "en-US",
+    "gender": "female",
+    "description": "A friendly and easy-going voice of an adult woman, medium pitch.",
+    "median_f0_hz": 200,
+    "reference": "voices/callirrhoe/en/reference.flac",
+    "reference_text": "voices/callirrhoe/en/reference.txt",
+    "emotions": {
+      "anger": 0.412,
+      "fear": 0.455,
+      "tenderness": 0.527
+    }
+  },
+  {
+    "voice": "charon",
+    "name": "Charon",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A calm, professional, informative voice of an adult man, low pitch.",
+    "median_f0_hz": 106,
+    "reference": "voices/charon/ru/reference.flac",
+    "reference_text": "voices/charon/ru/reference.txt",
+    "emotions": {
+      "anger": 0.347,
+      "joy": 0.319,
+      "tenderness": 0.501
+    }
+  },
+  {
+    "voice": "charon",
+    "name": "Charon",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A calm, professional, informative voice of an adult man, low pitch.",
+    "median_f0_hz": 100,
+    "reference": "voices/charon/en/reference.flac",
+    "reference_text": "voices/charon/en/reference.txt",
+    "emotions": {
+      "tenderness": 0.467
+    }
+  },
+  {
+    "voice": "despina",
+    "name": "Despina",
+    "language": "ru-RU",
+    "gender": "female",
+    "description": "A smooth and gentle voice of an adult woman, medium pitch.",
+    "median_f0_hz": 170,
+    "reference": "voices/despina/ru/reference.flac",
+    "reference_text": "voices/despina/ru/reference.txt",
+    "emotions": {
+      "fear": 0.472,
+      "joy": 0.345,
+      "sadness": 0.533,
+      "tenderness": 0.529
+    }
+  },
+  {
+    "voice": "despina",
+    "name": "Despina",
+    "language": "en-US",
+    "gender": "female",
+    "description": "A smooth and gentle voice of an adult woman, medium pitch.",
+    "median_f0_hz": 183,
+    "reference": "voices/despina/en/reference.flac",
+    "reference_text": "voices/despina/en/reference.txt",
+    "emotions": {
+      "anger": 0.338,
+      "fear": 0.504,
+      "tenderness": 0.619
+    }
+  },
+  {
+    "voice": "enceladus",
+    "name": "Enceladus",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A soft and breathy voice of an adult man, low pitch.",
+    "median_f0_hz": 91,
+    "reference": "voices/enceladus/ru/reference.flac",
+    "reference_text": "voices/enceladus/ru/reference.txt",
+    "emotions": {
+      "anger": 0.26,
+      "fear": 0.552,
+      "tenderness": 0.562
+    }
+  },
+  {
+    "voice": "enceladus",
+    "name": "Enceladus",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A soft and breathy voice of an adult man, low pitch.",
+    "median_f0_hz": 104,
+    "reference": "voices/enceladus/en/reference.flac",
+    "reference_text": "voices/enceladus/en/reference.txt",
+    "emotions": {
+      "anger": 0.272,
+      "fear": 0.461,
+      "joy": 0.329
+    }
+  },
+  {
+    "voice": "erinome",
+    "name": "Erinome",
+    "language": "ru-RU",
+    "gender": "female",
+    "description": "A clear and articulate voice of an adult woman, medium pitch.",
+    "median_f0_hz": 258,
+    "reference": "voices/erinome/ru/reference.flac",
+    "reference_text": "voices/erinome/ru/reference.txt",
+    "emotions": {
+      "joy": 0.338,
+      "sadness": 0.582,
+      "tenderness": 0.642
+    }
+  },
+  {
+    "voice": "erinome",
+    "name": "Erinome",
+    "language": "en-US",
+    "gender": "female",
+    "description": "A clear and articulate voice of an adult woman, medium pitch.",
+    "median_f0_hz": 220,
+    "reference": "voices/erinome/en/reference.flac",
+    "reference_text": "voices/erinome/en/reference.txt",
+    "emotions": {
+      "anger": 0.401,
+      "joy": 0.356
+    }
+  },
+  {
+    "voice": "fenrir",
+    "name": "Fenrir",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A passionate, energetic, excitable voice of an adult man, lower-medium pitch.",
+    "median_f0_hz": 150,
+    "reference": "voices/fenrir/ru/reference.flac",
+    "reference_text": "voices/fenrir/ru/reference.txt",
+    "emotions": {
+      "anger": 0.358,
+      "joy": 0.394,
+      "tenderness": 0.486
+    }
+  },
+  {
+    "voice": "gacrux",
+    "name": "Gacrux",
+    "language": "ru-RU",
+    "gender": "female",
+    "description": "A mature and steady voice of an adult woman, medium pitch.",
+    "median_f0_hz": 175,
+    "reference": "voices/gacrux/ru/reference.flac",
+    "reference_text": "voices/gacrux/ru/reference.txt",
+    "emotions": {
+      "anger": 0.368,
+      "fear": 0.479,
+      "joy": 0.463,
+      "sadness": 0.561,
+      "tenderness": 0.505
+    }
+  },
+  {
+    "voice": "gacrux",
+    "name": "Gacrux",
+    "language": "en-US",
+    "gender": "female",
+    "description": "A mature and steady voice of an adult woman, medium pitch.",
+    "median_f0_hz": 185,
+    "reference": "voices/gacrux/en/reference.flac",
+    "reference_text": "voices/gacrux/en/reference.txt",
+    "emotions": {
+      "anger": 0.389,
+      "fear": 0.501,
+      "joy": 0.33,
+      "tenderness": 0.645
+    }
+  },
+  {
+    "voice": "iapetus",
+    "name": "Iapetus",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A clear and clean voice of an adult man, lower-medium pitch.",
+    "median_f0_hz": 94,
+    "reference": "voices/iapetus/ru/reference.flac",
+    "reference_text": "voices/iapetus/ru/reference.txt",
+    "emotions": {
+      "sadness": 0.461,
+      "tenderness": 0.6
+    }
+  },
+  {
+    "voice": "iapetus",
+    "name": "Iapetus",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A clear and clean voice of an adult man, lower-medium pitch.",
+    "median_f0_hz": 117,
+    "reference": "voices/iapetus/en/reference.flac",
+    "reference_text": "voices/iapetus/en/reference.txt",
+    "emotions": {
+      "anger": 0.277
+    }
+  },
+  {
+    "voice": "kore",
+    "name": "Kore",
+    "language": "ru-RU",
+    "gender": "female",
+    "description": "A strong and firm voice of an adult woman, medium pitch.",
+    "median_f0_hz": 218,
+    "reference": "voices/kore/ru/reference.flac",
+    "reference_text": "voices/kore/ru/reference.txt",
+    "emotions": {
+      "anger": 0.571,
+      "sadness": 0.544,
+      "tenderness": 0.487
+    }
+  },
+  {
+    "voice": "kore",
+    "name": "Kore",
+    "language": "en-US",
+    "gender": "female",
+    "description": "A strong and firm voice of an adult woman, medium pitch.",
+    "median_f0_hz": 222,
+    "reference": "voices/kore/en/reference.flac",
+    "reference_text": "voices/kore/en/reference.txt",
+    "emotions": {
+      "anger": 0.381,
+      "fear": 0.48,
+      "joy": 0.465,
+      "tenderness": 0.487
+    }
+  },
+  {
+    "voice": "laomedeia",
+    "name": "Laomedeia",
+    "language": "ru-RU",
+    "gender": "female",
+    "description": "A positive and upbeat voice of an adult woman, high pitch.",
+    "median_f0_hz": 267,
+    "reference": "voices/laomedeia/ru/reference.flac",
+    "reference_text": "voices/laomedeia/ru/reference.txt",
+    "emotions": {
+      "anger": 0.464,
+      "fear": 0.57,
+      "joy": 0.475,
+      "sadness": 0.609,
+      "tenderness": 0.587
+    }
+  },
+  {
+    "voice": "laomedeia",
+    "name": "Laomedeia",
+    "language": "en-US",
+    "gender": "female",
+    "description": "A positive and upbeat voice of an adult woman, high pitch.",
+    "median_f0_hz": 255,
+    "reference": "voices/laomedeia/en/reference.flac",
+    "reference_text": "voices/laomedeia/en/reference.txt",
+    "emotions": {
+      "anger": 0.49,
+      "fear": 0.565,
+      "joy": 0.429,
+      "tenderness": 0.516
+    }
+  },
+  {
+    "voice": "leda",
+    "name": "Leda",
+    "language": "ru-RU",
+    "gender": "female",
+    "description": "A youthful and energetic voice of an adult woman, high pitch.",
+    "median_f0_hz": 258,
+    "reference": "voices/leda/ru/reference.flac",
+    "reference_text": "voices/leda/ru/reference.txt",
+    "emotions": {
+      "anger": 0.583,
+      "joy": 0.551,
+      "sadness": 0.622,
+      "tenderness": 0.691
+    }
+  },
+  {
+    "voice": "leda",
+    "name": "Leda",
+    "language": "en-US",
+    "gender": "female",
+    "description": "A youthful and energetic voice of an adult woman, high pitch.",
+    "median_f0_hz": 324,
+    "reference": "voices/leda/en/reference.flac",
+    "reference_text": "voices/leda/en/reference.txt",
+    "emotions": {
+      "anger": 0.584,
+      "fear": 0.636,
+      "joy": 0.565,
+      "sadness": 0.595,
+      "tenderness": 0.744
+    }
+  },
+  {
+    "voice": "orus",
+    "name": "Orus",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A calm and firm voice of an adult man, lower-medium pitch.",
+    "median_f0_hz": 84,
+    "reference": "voices/orus/ru/reference.flac",
+    "reference_text": "voices/orus/ru/reference.txt",
+    "emotions": {
+      "tenderness": 0.457
+    }
+  },
+  {
+    "voice": "orus",
+    "name": "Orus",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A calm and firm voice of an adult man, lower-medium pitch.",
+    "median_f0_hz": 105,
+    "reference": "voices/orus/en/reference.flac",
+    "reference_text": "voices/orus/en/reference.txt",
+    "emotions": {}
+  },
+  {
+    "voice": "puck",
+    "name": "Puck",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "An upbeat and lively voice of an adult man, medium pitch.",
+    "median_f0_hz": 121,
+    "reference": "voices/puck/ru/reference.flac",
+    "reference_text": "voices/puck/ru/reference.txt",
+    "emotions": {
+      "sadness": 0.511,
+      "tenderness": 0.451
+    }
+  },
+  {
+    "voice": "puck",
+    "name": "Puck",
+    "language": "en-US",
+    "gender": "male",
+    "description": "An upbeat and lively voice of an adult man, medium pitch.",
+    "median_f0_hz": 154,
+    "reference": "voices/puck/en/reference.flac",
+    "reference_text": "voices/puck/en/reference.txt",
+    "emotions": {
+      "anger": 0.455,
+      "joy": 0.487
+    }
+  },
+  {
+    "voice": "pulcherrima",
+    "name": "Pulcherrima",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A forward and enterprising voice of an adult man, medium pitch.",
+    "median_f0_hz": 113,
+    "reference": "voices/pulcherrima/ru/reference.flac",
+    "reference_text": "voices/pulcherrima/ru/reference.txt",
+    "emotions": {
+      "sadness": 0.498,
+      "tenderness": 0.523
+    }
+  },
+  {
+    "voice": "pulcherrima",
+    "name": "Pulcherrima",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A forward and enterprising voice of an adult man, medium pitch.",
+    "median_f0_hz": 130,
+    "reference": "voices/pulcherrima/en/reference.flac",
+    "reference_text": "voices/pulcherrima/en/reference.txt",
+    "emotions": {
+      "anger": 0.399,
+      "joy": 0.431
+    }
+  },
+  {
+    "voice": "rasalgethi",
+    "name": "Rasalgethi",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A professional narrator, informative voice of an adult man, medium pitch.",
+    "median_f0_hz": 128,
+    "reference": "voices/rasalgethi/ru/reference.flac",
+    "reference_text": "voices/rasalgethi/ru/reference.txt",
+    "emotions": {
+      "tenderness": 0.51
+    }
+  },
+  {
+    "voice": "rasalgethi",
+    "name": "Rasalgethi",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A professional narrator, informative voice of an adult man, medium pitch.",
+    "median_f0_hz": 135,
+    "reference": "voices/rasalgethi/en/reference.flac",
+    "reference_text": "voices/rasalgethi/en/reference.txt",
+    "emotions": {}
+  },
+  {
+    "voice": "sadachbia",
+    "name": "Sadachbia",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A lively and vivid voice of an adult man, low pitch.",
+    "median_f0_hz": 105,
+    "reference": "voices/sadachbia/ru/reference.flac",
+    "reference_text": "voices/sadachbia/ru/reference.txt",
+    "emotions": {
+      "tenderness": 0.566
+    }
+  },
+  {
+    "voice": "sadachbia",
+    "name": "Sadachbia",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A lively and vivid voice of an adult man, low pitch.",
+    "median_f0_hz": 105,
+    "reference": "voices/sadachbia/en/reference.flac",
+    "reference_text": "voices/sadachbia/en/reference.txt",
+    "emotions": {
+      "tenderness": 0.561
+    }
+  },
+  {
+    "voice": "sadaltager",
+    "name": "Sadaltager",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A knowledgeable and learned voice of an adult man, medium pitch.",
+    "median_f0_hz": 94,
+    "reference": "voices/sadaltager/ru/reference.flac",
+    "reference_text": "voices/sadaltager/ru/reference.txt",
+    "emotions": {
+      "tenderness": 0.56
+    }
+  },
+  {
+    "voice": "sadaltager",
+    "name": "Sadaltager",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A knowledgeable and learned voice of an adult man, medium pitch.",
+    "median_f0_hz": 106,
+    "reference": "voices/sadaltager/en/reference.flac",
+    "reference_text": "voices/sadaltager/en/reference.txt",
+    "emotions": {
+      "anger": 0.32,
+      "fear": 0.469,
+      "joy": 0.486,
+      "tenderness": 0.463
+    }
+  },
+  {
+    "voice": "schedar",
+    "name": "Schedar",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "An even and steady voice of an adult man, lower-medium pitch.",
+    "median_f0_hz": 98,
+    "reference": "voices/schedar/ru/reference.flac",
+    "reference_text": "voices/schedar/ru/reference.txt",
+    "emotions": {
+      "fear": 0.48,
+      "sadness": 0.485
+    }
+  },
+  {
+    "voice": "schedar",
+    "name": "Schedar",
+    "language": "en-US",
+    "gender": "male",
+    "description": "An even and steady voice of an adult man, lower-medium pitch.",
+    "median_f0_hz": 125,
+    "reference": "voices/schedar/en/reference.flac",
+    "reference_text": "voices/schedar/en/reference.txt",
+    "emotions": {
+      "anger": 0.307,
+      "joy": 0.303
+    }
+  },
+  {
+    "voice": "sulafat",
+    "name": "Sulafat",
+    "language": "ru-RU",
+    "gender": "female",
+    "description": "A warm and approachable voice of an adult woman, medium pitch.",
+    "median_f0_hz": 194,
+    "reference": "voices/sulafat/ru/reference.flac",
+    "reference_text": "voices/sulafat/ru/reference.txt",
+    "emotions": {
+      "fear": 0.455,
+      "joy": 0.493,
+      "sadness": 0.513,
+      "tenderness": 0.604
+    }
+  },
+  {
+    "voice": "sulafat",
+    "name": "Sulafat",
+    "language": "en-US",
+    "gender": "female",
+    "description": "A warm and approachable voice of an adult woman, medium pitch.",
+    "median_f0_hz": 183,
+    "reference": "voices/sulafat/en/reference.flac",
+    "reference_text": "voices/sulafat/en/reference.txt",
+    "emotions": {
+      "anger": 0.367,
+      "fear": 0.563,
+      "sadness": 0.451,
+      "tenderness": 0.601
+    }
+  },
+  {
+    "voice": "umbriel",
+    "name": "Umbriel",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A relaxed and easy-going voice of an adult man, lower-medium pitch.",
+    "median_f0_hz": 109,
+    "reference": "voices/umbriel/ru/reference.flac",
+    "reference_text": "voices/umbriel/ru/reference.txt",
+    "emotions": {
+      "sadness": 0.473,
+      "tenderness": 0.604
+    }
+  },
+  {
+    "voice": "umbriel",
+    "name": "Umbriel",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A relaxed and easy-going voice of an adult man, lower-medium pitch.",
+    "median_f0_hz": 117,
+    "reference": "voices/umbriel/en/reference.flac",
+    "reference_text": "voices/umbriel/en/reference.txt",
+    "emotions": {
+      "fear": 0.458,
+      "joy": 0.323
+    }
+  },
+  {
+    "voice": "vindemiatrix",
+    "name": "Vindemiatrix",
+    "language": "ru-RU",
+    "gender": "female",
+    "description": "A gentle and delicate voice of an adult woman, medium pitch.",
+    "median_f0_hz": 220,
+    "reference": "voices/vindemiatrix/ru/reference.flac",
+    "reference_text": "voices/vindemiatrix/ru/reference.txt",
+    "emotions": {
+      "fear": 0.585,
+      "sadness": 0.682,
+      "tenderness": 0.722
+    }
+  },
+  {
+    "voice": "vindemiatrix",
+    "name": "Vindemiatrix",
+    "language": "en-US",
+    "gender": "female",
+    "description": "A gentle and delicate voice of an adult woman, medium pitch.",
+    "median_f0_hz": 188,
+    "reference": "voices/vindemiatrix/en/reference.flac",
+    "reference_text": "voices/vindemiatrix/en/reference.txt",
+    "emotions": {
+      "anger": 0.327,
+      "fear": 0.607,
+      "joy": 0.327,
+      "tenderness": 0.582
+    }
+  },
+  {
+    "voice": "zephyr",
+    "name": "Zephyr",
+    "language": "ru-RU",
+    "gender": "female",
+    "description": "A bright and clear voice of an adult woman, high pitch.",
+    "median_f0_hz": 289,
+    "reference": "voices/zephyr/ru/reference.flac",
+    "reference_text": "voices/zephyr/ru/reference.txt",
+    "emotions": {
+      "fear": 0.566,
+      "sadness": 0.604,
+      "tenderness": 0.708
+    }
+  },
+  {
+    "voice": "zephyr",
+    "name": "Zephyr",
+    "language": "en-US",
+    "gender": "female",
+    "description": "A bright and clear voice of an adult woman, high pitch.",
+    "median_f0_hz": 304,
+    "reference": "voices/zephyr/en/reference.flac",
+    "reference_text": "voices/zephyr/en/reference.txt",
+    "emotions": {
+      "anger": 0.494,
+      "joy": 0.431
+    }
+  },
+  {
+    "voice": "zubenelgenubi",
+    "name": "Zubenelgenubi",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A casual and relaxed voice of an adult man, lower-medium pitch.",
+    "median_f0_hz": 89,
+    "reference": "voices/zubenelgenubi/ru/reference.flac",
+    "reference_text": "voices/zubenelgenubi/ru/reference.txt",
+    "emotions": {
+      "sadness": 0.465,
+      "tenderness": 0.583
+    }
+  },
+  {
+    "voice": "zubenelgenubi",
+    "name": "Zubenelgenubi",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A casual and relaxed voice of an adult man, lower-medium pitch.",
+    "median_f0_hz": 103,
+    "reference": "voices/zubenelgenubi/en/reference.flac",
+    "reference_text": "voices/zubenelgenubi/en/reference.txt",
+    "emotions": {
+      "anger": 0.258,
+      "joy": 0.326
+    }
+  }
+]

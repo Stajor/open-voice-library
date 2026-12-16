@@ -1,0 +1,14 @@
+{
+  "voice": "algenib",
+  "name": "Algenib",
+  "language": "en-US",
+  "gender": "male",
+  "description": "A gravelly and textured voice of an adult man, low pitch.",
+  "median_f0_hz": 114,
+  "reference": "voices/algenib/en/reference.flac",
+  "reference_text": "voices/algenib/en/reference.txt",
+  "emotions": {
+    "anger": 0.276,
+    "joy": 0.32
+  }
+}

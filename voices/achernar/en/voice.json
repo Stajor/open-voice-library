@@ -1,0 +1,17 @@
+{
+  "voice": "achernar",
+  "name": "Achernar",
+  "language": "en-US",
+  "gender": "female",
+  "description": "A soft and warm voice of an adult woman, high pitch.",
+  "median_f0_hz": 273,
+  "reference": "voices/achernar/en/reference.flac",
+  "reference_text": "voices/achernar/en/reference.txt",
+  "emotions": {
+    "anger": 0.418,
+    "fear": 0.527,
+    "joy": 0.587,
+    "sadness": 0.617,
+    "tenderness": 0.468
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "voice": "umbriel",
+  "name": "Umbriel",
+  "language": "en-US",
+  "gender": "male",
+  "description": "A relaxed and easy-going voice of an adult man, lower-medium pitch.",
+  "median_f0_hz": 117,
+  "reference": "voices/umbriel/en/reference.flac",
+  "reference_text": "voices/umbriel/en/reference.txt",
+  "emotions": {
+    "fear": 0.458,
+    "joy": 0.323
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "voice": "pulcherrima",
+  "name": "Pulcherrima",
+  "language": "en-US",
+  "gender": "male",
+  "description": "A forward and enterprising voice of an adult man, medium pitch.",
+  "median_f0_hz": 130,
+  "reference": "voices/pulcherrima/en/reference.flac",
+  "reference_text": "voices/pulcherrima/en/reference.txt",
+  "emotions": {
+    "anger": 0.399,
+    "joy": 0.431
+  }
+}

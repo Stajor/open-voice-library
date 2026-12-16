@@ -1,0 +1,15 @@
+{
+  "voice": "vindemiatrix",
+  "name": "Vindemiatrix",
+  "language": "ru-RU",
+  "gender": "female",
+  "description": "A gentle and delicate voice of an adult woman, medium pitch.",
+  "median_f0_hz": 220,
+  "reference": "voices/vindemiatrix/ru/reference.flac",
+  "reference_text": "voices/vindemiatrix/ru/reference.txt",
+  "emotions": {
+    "fear": 0.585,
+    "sadness": 0.682,
+    "tenderness": 0.722
+  }
+}

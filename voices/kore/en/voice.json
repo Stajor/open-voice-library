@@ -1,0 +1,16 @@
+{
+  "voice": "kore",
+  "name": "Kore",
+  "language": "en-US",
+  "gender": "female",
+  "description": "A strong and firm voice of an adult woman, medium pitch.",
+  "median_f0_hz": 222,
+  "reference": "voices/kore/en/reference.flac",
+  "reference_text": "voices/kore/en/reference.txt",
+  "emotions": {
+    "anger": 0.381,
+    "fear": 0.48,
+    "joy": 0.465,
+    "tenderness": 0.487
+  }
+}

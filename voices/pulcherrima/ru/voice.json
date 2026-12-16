@@ -1,0 +1,14 @@
+{
+  "voice": "pulcherrima",
+  "name": "Pulcherrima",
+  "language": "ru-RU",
+  "gender": "male",
+  "description": "A forward and enterprising voice of an adult man, medium pitch.",
+  "median_f0_hz": 113,
+  "reference": "voices/pulcherrima/ru/reference.flac",
+  "reference_text": "voices/pulcherrima/ru/reference.txt",
+  "emotions": {
+    "sadness": 0.498,
+    "tenderness": 0.523
+  }
+}

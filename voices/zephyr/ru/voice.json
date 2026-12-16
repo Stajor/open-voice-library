@@ -1,0 +1,15 @@
+{
+  "voice": "zephyr",
+  "name": "Zephyr",
+  "language": "ru-RU",
+  "gender": "female",
+  "description": "A bright and clear voice of an adult woman, high pitch.",
+  "median_f0_hz": 289,
+  "reference": "voices/zephyr/ru/reference.flac",
+  "reference_text": "voices/zephyr/ru/reference.txt",
+  "emotions": {
+    "fear": 0.566,
+    "sadness": 0.604,
+    "tenderness": 0.708
+  }
+}

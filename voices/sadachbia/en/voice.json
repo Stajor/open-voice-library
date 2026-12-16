@@ -1,0 +1,13 @@
+{
+  "voice": "sadachbia",
+  "name": "Sadachbia",
+  "language": "en-US",
+  "gender": "male",
+  "description": "A lively and vivid voice of an adult man, low pitch.",
+  "median_f0_hz": 105,
+  "reference": "voices/sadachbia/en/reference.flac",
+  "reference_text": "voices/sadachbia/en/reference.txt",
+  "emotions": {
+    "tenderness": 0.561
+  }
+}

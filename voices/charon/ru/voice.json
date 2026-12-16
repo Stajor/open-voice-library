@@ -1,0 +1,15 @@
+{
+  "voice": "charon",
+  "name": "Charon",
+  "language": "ru-RU",
+  "gender": "male",
+  "description": "A calm, professional, informative voice of an adult man, low pitch.",
+  "median_f0_hz": 106,
+  "reference": "voices/charon/ru/reference.flac",
+  "reference_text": "voices/charon/ru/reference.txt",
+  "emotions": {
+    "anger": 0.347,
+    "joy": 0.319,
+    "tenderness": 0.501
+  }
+}

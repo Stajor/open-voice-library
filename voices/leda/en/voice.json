@@ -1,0 +1,17 @@
+{
+  "voice": "leda",
+  "name": "Leda",
+  "language": "en-US",
+  "gender": "female",
+  "description": "A youthful and energetic voice of an adult woman, high pitch.",
+  "median_f0_hz": 324,
+  "reference": "voices/leda/en/reference.flac",
+  "reference_text": "voices/leda/en/reference.txt",
+  "emotions": {
+    "anger": 0.584,
+    "fear": 0.636,
+    "joy": 0.565,
+    "sadness": 0.595,
+    "tenderness": 0.744
+  }
+}

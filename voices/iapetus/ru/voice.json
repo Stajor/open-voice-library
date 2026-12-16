@@ -1,0 +1,14 @@
+{
+  "voice": "iapetus",
+  "name": "Iapetus",
+  "language": "ru-RU",
+  "gender": "male",
+  "description": "A clear and clean voice of an adult man, lower-medium pitch.",
+  "median_f0_hz": 94,
+  "reference": "voices/iapetus/ru/reference.flac",
+  "reference_text": "voices/iapetus/ru/reference.txt",
+  "emotions": {
+    "sadness": 0.461,
+    "tenderness": 0.6
+  }
+}

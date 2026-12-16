@@ -1,0 +1,16 @@
+{
+  "voice": "sulafat",
+  "name": "Sulafat",
+  "language": "ru-RU",
+  "gender": "female",
+  "description": "A warm and approachable voice of an adult woman, medium pitch.",
+  "median_f0_hz": 194,
+  "reference": "voices/sulafat/ru/reference.flac",
+  "reference_text": "voices/sulafat/ru/reference.txt",
+  "emotions": {
+    "fear": 0.455,
+    "joy": 0.493,
+    "sadness": 0.513,
+    "tenderness": 0.604
+  }
+}

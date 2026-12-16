@@ -1,0 +1,17 @@
+{
+  "voice": "autonoe",
+  "name": "Autonoe",
+  "language": "ru-RU",
+  "gender": "female",
+  "description": "A bright and cheerful voice of an adult woman, medium pitch.",
+  "median_f0_hz": 273,
+  "reference": "voices/autonoe/ru/reference.flac",
+  "reference_text": "voices/autonoe/ru/reference.txt",
+  "emotions": {
+    "anger": 0.306,
+    "fear": 0.531,
+    "joy": 0.516,
+    "sadness": 0.554,
+    "tenderness": 0.582
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "voice": "puck",
+  "name": "Puck",
+  "language": "en-US",
+  "gender": "male",
+  "description": "An upbeat and lively voice of an adult man, medium pitch.",
+  "median_f0_hz": 154,
+  "reference": "voices/puck/en/reference.flac",
+  "reference_text": "voices/puck/en/reference.txt",
+  "emotions": {
+    "anger": 0.455,
+    "joy": 0.487
+  }
+}

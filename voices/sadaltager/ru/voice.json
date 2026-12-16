@@ -1,0 +1,13 @@
+{
+  "voice": "sadaltager",
+  "name": "Sadaltager",
+  "language": "ru-RU",
+  "gender": "male",
+  "description": "A knowledgeable and learned voice of an adult man, medium pitch.",
+  "median_f0_hz": 94,
+  "reference": "voices/sadaltager/ru/reference.flac",
+  "reference_text": "voices/sadaltager/ru/reference.txt",
+  "emotions": {
+    "tenderness": 0.56
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "voice": "laomedeia",
+  "name": "Laomedeia",
+  "language": "ru-RU",
+  "gender": "female",
+  "description": "A positive and upbeat voice of an adult woman, high pitch.",
+  "median_f0_hz": 267,
+  "reference": "voices/laomedeia/ru/reference.flac",
+  "reference_text": "voices/laomedeia/ru/reference.txt",
+  "emotions": {
+    "anger": 0.464,
+    "fear": 0.57,
+    "joy": 0.475,
+    "sadness": 0.609,
+    "tenderness": 0.587
+  }
+}
