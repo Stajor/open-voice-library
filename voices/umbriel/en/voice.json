@@ -8,7 +8,10 @@
   "reference": "voices/umbriel/en/reference.flac",
   "reference_text": "voices/umbriel/en/reference.txt",
   "emotions": {
+    "anger": 0.27,
     "fear": 0.458,
-    "joy": 0.323
+    "joy": 0.323,
+    "sadness": 0.471,
+    "tenderness": 0.507
   }
 }

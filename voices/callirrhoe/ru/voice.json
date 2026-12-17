@@ -9,6 +9,7 @@
   "reference_text": "voices/callirrhoe/ru/reference.txt",
   "emotions": {
     "anger": 0.44,
+    "fear": 0.479,
     "joy": 0.432,
     "sadness": 0.465,
     "tenderness": 0.666

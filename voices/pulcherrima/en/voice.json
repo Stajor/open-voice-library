@@ -9,6 +9,7 @@
   "reference_text": "voices/pulcherrima/en/reference.txt",
   "emotions": {
     "anger": 0.399,
+    "fear": 0.498,
     "joy": 0.431
   }
 }

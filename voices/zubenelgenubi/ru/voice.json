@@ -10,6 +10,7 @@
   "emotions": {
     "anger": 0.386,
     "fear": 0.562,
+    "joy": 0.361,
     "sadness": 0.465,
     "tenderness": 0.583
   }

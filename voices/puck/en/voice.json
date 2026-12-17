@@ -9,6 +9,9 @@
   "reference_text": "voices/puck/en/reference.txt",
   "emotions": {
     "anger": 0.455,
-    "joy": 0.487
+    "fear": 0.454,
+    "joy": 0.487,
+    "sadness": 0.481,
+    "tenderness": 0.56
   }
 }

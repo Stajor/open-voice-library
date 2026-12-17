@@ -9,6 +9,7 @@
   "reference_text": "voices/algieba/ru/reference.txt",
   "emotions": {
     "anger": 0.326,
+    "fear": 0.452,
     "joy": 0.303,
     "sadness": 0.511,
     "tenderness": 0.555

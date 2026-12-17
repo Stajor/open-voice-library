@@ -9,6 +9,7 @@
   "reference_text": "voices/iapetus/ru/reference.txt",
   "emotions": {
     "anger": 0.28,
+    "fear": 0.538,
     "joy": 0.322,
     "sadness": 0.461,
     "tenderness": 0.6

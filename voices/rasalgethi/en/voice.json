@@ -8,6 +8,7 @@
   "reference": "voices/rasalgethi/en/reference.flac",
   "reference_text": "voices/rasalgethi/en/reference.txt",
   "emotions": {
-    "anger": 0.28
+    "anger": 0.28,
+    "joy": 0.357
   }
 }

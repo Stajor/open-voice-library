@@ -8,7 +8,10 @@
   "reference": "voices/sadachbia/en/reference.flac",
   "reference_text": "voices/sadachbia/en/reference.txt",
   "emotions": {
+    "anger": 0.31,
     "fear": 0.576,
+    "joy": 0.418,
+    "sadness": 0.454,
     "tenderness": 0.561
   }
 }
