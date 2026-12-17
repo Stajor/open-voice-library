@@ -9,6 +9,7 @@
   "reference_text": "voices/algenib/ru/reference.txt",
   "emotions": {
     "anger": 0.27,
-    "sadness": 0.535
+    "sadness": 0.535,
+    "tenderness": 0.576
   }
 }

@@ -9,6 +9,9 @@
   "reference_text": "voices/zephyr/en/reference.txt",
   "emotions": {
     "anger": 0.494,
-    "joy": 0.431
+    "fear": 0.486,
+    "joy": 0.431,
+    "sadness": 0.456,
+    "tenderness": 0.544
   }
 }

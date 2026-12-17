@@ -8,6 +8,8 @@
   "reference": "voices/iapetus/en/reference.flac",
   "reference_text": "voices/iapetus/en/reference.txt",
   "emotions": {
-    "anger": 0.277
+    "anger": 0.277,
+    "sadness": 0.452,
+    "tenderness": 0.474
   }
 }

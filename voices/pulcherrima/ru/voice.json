@@ -8,6 +8,8 @@
   "reference": "voices/pulcherrima/ru/reference.flac",
   "reference_text": "voices/pulcherrima/ru/reference.txt",
   "emotions": {
+    "anger": 0.459,
+    "joy": 0.424,
     "sadness": 0.498,
     "tenderness": 0.523
   }

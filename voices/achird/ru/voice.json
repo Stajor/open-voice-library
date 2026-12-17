@@ -9,7 +9,9 @@
   "reference_text": "voices/achird/ru/reference.txt",
   "emotions": {
     "anger": 0.263,
+    "fear": 0.511,
     "joy": 0.308,
+    "sadness": 0.479,
     "tenderness": 0.572
   }
 }

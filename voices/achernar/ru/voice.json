@@ -8,6 +8,7 @@
   "reference": "voices/achernar/ru/reference.flac",
   "reference_text": "voices/achernar/ru/reference.txt",
   "emotions": {
+    "anger": 0.336,
     "fear": 0.512,
     "joy": 0.578,
     "sadness": 0.485,

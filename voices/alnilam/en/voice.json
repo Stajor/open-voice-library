@@ -8,6 +8,7 @@
   "reference": "voices/alnilam/en/reference.flac",
   "reference_text": "voices/alnilam/en/reference.txt",
   "emotions": {
+    "anger": 0.326,
     "fear": 0.471,
     "joy": 0.448,
     "sadness": 0.547,

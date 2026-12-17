@@ -8,6 +8,8 @@
   "reference": "voices/erinome/ru/reference.flac",
   "reference_text": "voices/erinome/ru/reference.txt",
   "emotions": {
+    "anger": 0.35,
+    "fear": 0.451,
     "joy": 0.338,
     "sadness": 0.582,
     "tenderness": 0.642

@@ -7,5 +7,7 @@
   "median_f0_hz": 135,
   "reference": "voices/rasalgethi/en/reference.flac",
   "reference_text": "voices/rasalgethi/en/reference.txt",
-  "emotions": {}
+  "emotions": {
+    "anger": 0.28
+  }
 }
