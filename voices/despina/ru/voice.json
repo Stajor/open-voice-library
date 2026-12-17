@@ -8,6 +8,7 @@
   "reference": "voices/despina/ru/reference.flac",
   "reference_text": "voices/despina/ru/reference.txt",
   "emotions": {
+    "anger": 0.283,
     "fear": 0.472,
     "joy": 0.345,
     "sadness": 0.533,

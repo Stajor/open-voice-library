@@ -8,6 +8,8 @@
   "reference": "voices/zubenelgenubi/ru/reference.flac",
   "reference_text": "voices/zubenelgenubi/ru/reference.txt",
   "emotions": {
+    "anger": 0.386,
+    "fear": 0.562,
     "sadness": 0.465,
     "tenderness": 0.583
   }

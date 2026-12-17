@@ -8,7 +8,9 @@
   "reference": "voices/zephyr/ru/reference.flac",
   "reference_text": "voices/zephyr/ru/reference.txt",
   "emotions": {
+    "anger": 0.476,
     "fear": 0.566,
+    "joy": 0.359,
     "sadness": 0.604,
     "tenderness": 0.708
   }

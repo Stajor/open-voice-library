@@ -9,6 +9,8 @@
   "reference_text": "voices/aoede/en/reference.txt",
   "emotions": {
     "anger": 0.383,
+    "fear": 0.55,
+    "sadness": 0.5,
     "tenderness": 0.532
   }
 }

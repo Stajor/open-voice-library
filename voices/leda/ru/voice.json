@@ -9,6 +9,7 @@
   "reference_text": "voices/leda/ru/reference.txt",
   "emotions": {
     "anger": 0.583,
+    "fear": 0.563,
     "joy": 0.551,
     "sadness": 0.622,
     "tenderness": 0.691

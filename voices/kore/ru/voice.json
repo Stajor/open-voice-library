@@ -9,6 +9,7 @@
   "reference_text": "voices/kore/ru/reference.txt",
   "emotions": {
     "anger": 0.571,
+    "joy": 0.463,
     "sadness": 0.544,
     "tenderness": 0.487
   }

@@ -9,6 +9,7 @@
   "reference_text": "voices/schedar/en/reference.txt",
   "emotions": {
     "anger": 0.307,
-    "joy": 0.303
+    "joy": 0.303,
+    "tenderness": 0.461
   }
 }

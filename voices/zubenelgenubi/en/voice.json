@@ -9,6 +9,8 @@
   "reference_text": "voices/zubenelgenubi/en/reference.txt",
   "emotions": {
     "anger": 0.258,
-    "joy": 0.326
+    "joy": 0.326,
+    "sadness": 0.52,
+    "tenderness": 0.535
   }
 }

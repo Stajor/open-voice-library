@@ -9,6 +9,7 @@
     "reference": "voices/achernar/ru/reference.flac",
     "reference_text": "voices/achernar/ru/reference.txt",
     "emotions": {
+      "anger": 0.336,
       "fear": 0.512,
       "joy": 0.578,
       "sadness": 0.485,
@@ -43,7 +44,9 @@
     "reference_text": "voices/achird/ru/reference.txt",
     "emotions": {
       "anger": 0.263,
+      "fear": 0.511,
       "joy": 0.308,
+      "sadness": 0.479,
       "tenderness": 0.572
     }
   },
@@ -58,7 +61,9 @@
     "reference_text": "voices/achird/en/reference.txt",
     "emotions": {
       "anger": 0.522,
-      "fear": 0.528
+      "fear": 0.528,
+      "joy": 0.46,
+      "tenderness": 0.521
     }
   },
   {
@@ -72,7 +77,8 @@
     "reference_text": "voices/algenib/ru/reference.txt",
     "emotions": {
       "anger": 0.27,
-      "sadness": 0.535
+      "sadness": 0.535,
+      "tenderness": 0.576
     }
   },
   {
@@ -115,7 +121,8 @@
     "reference": "voices/algieba/en/reference.flac",
     "reference_text": "voices/algieba/en/reference.txt",
     "emotions": {
-      "anger": 0.282
+      "anger": 0.282,
+      "tenderness": 0.457
     }
   },
   {
@@ -144,6 +151,7 @@
     "reference": "voices/alnilam/en/reference.flac",
     "reference_text": "voices/alnilam/en/reference.txt",
     "emotions": {
+      "anger": 0.326,
       "fear": 0.471,
       "joy": 0.448,
       "sadness": 0.547,
@@ -162,6 +170,7 @@
     "emotions": {
       "anger": 0.251,
       "fear": 0.478,
+      "joy": 0.37,
       "sadness": 0.627,
       "tenderness": 0.515
     }
@@ -177,6 +186,8 @@
     "reference_text": "voices/aoede/en/reference.txt",
     "emotions": {
       "anger": 0.383,
+      "fear": 0.55,
+      "sadness": 0.5,
       "tenderness": 0.532
     }
   },
@@ -210,6 +221,7 @@
       "anger": 0.578,
       "fear": 0.533,
       "joy": 0.502,
+      "sadness": 0.538,
       "tenderness": 0.737
     }
   },
@@ -225,6 +237,7 @@
     "emotions": {
       "anger": 0.44,
       "joy": 0.432,
+      "sadness": 0.465,
       "tenderness": 0.666
     }
   },
@@ -240,6 +253,8 @@
     "emotions": {
       "anger": 0.412,
       "fear": 0.455,
+      "joy": 0.328,
+      "sadness": 0.501,
       "tenderness": 0.527
     }
   },
@@ -254,7 +269,9 @@
     "reference_text": "voices/charon/ru/reference.txt",
     "emotions": {
       "anger": 0.347,
+      "fear": 0.497,
       "joy": 0.319,
+      "sadness": 0.516,
       "tenderness": 0.501
     }
   },
@@ -268,6 +285,8 @@
     "reference": "voices/charon/en/reference.flac",
     "reference_text": "voices/charon/en/reference.txt",
     "emotions": {
+      "anger": 0.297,
+      "joy": 0.311,
       "tenderness": 0.467
     }
   },
@@ -281,6 +300,7 @@
     "reference": "voices/despina/ru/reference.flac",
     "reference_text": "voices/despina/ru/reference.txt",
     "emotions": {
+      "anger": 0.283,
       "fear": 0.472,
       "joy": 0.345,
       "sadness": 0.533,
@@ -299,6 +319,7 @@
     "emotions": {
       "anger": 0.338,
       "fear": 0.504,
+      "joy": 0.335,
       "tenderness": 0.619
     }
   },
@@ -314,6 +335,7 @@
     "emotions": {
       "anger": 0.26,
       "fear": 0.552,
+      "sadness": 0.54,
       "tenderness": 0.562
     }
   },
@@ -329,7 +351,8 @@
     "emotions": {
       "anger": 0.272,
       "fear": 0.461,
-      "joy": 0.329
+      "joy": 0.329,
+      "tenderness": 0.667
     }
   },
   {
@@ -342,6 +365,8 @@
     "reference": "voices/erinome/ru/reference.flac",
     "reference_text": "voices/erinome/ru/reference.txt",
     "emotions": {
+      "anger": 0.35,
+      "fear": 0.451,
       "joy": 0.338,
       "sadness": 0.582,
       "tenderness": 0.642
@@ -373,7 +398,22 @@
     "emotions": {
       "anger": 0.358,
       "joy": 0.394,
+      "sadness": 0.477,
       "tenderness": 0.486
+    }
+  },
+  {
+    "voice": "fenrir",
+    "name": "Fenrir",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A passionate, energetic, excitable voice of an adult man, lower-medium pitch. Deep adult male voice, clearly a man.",
+    "median_f0_hz": 140,
+    "reference": "voices/fenrir/en/reference.flac",
+    "reference_text": "voices/fenrir/en/reference.txt",
+    "emotions": {
+      "anger": 0.303,
+      "tenderness": 0.457
     }
   },
   {
@@ -406,6 +446,7 @@
       "anger": 0.389,
       "fear": 0.501,
       "joy": 0.33,
+      "sadness": 0.51,
       "tenderness": 0.645
     }
   },
@@ -419,6 +460,8 @@
     "reference": "voices/iapetus/ru/reference.flac",
     "reference_text": "voices/iapetus/ru/reference.txt",
     "emotions": {
+      "anger": 0.28,
+      "joy": 0.322,
       "sadness": 0.461,
       "tenderness": 0.6
     }
@@ -433,7 +476,9 @@
     "reference": "voices/iapetus/en/reference.flac",
     "reference_text": "voices/iapetus/en/reference.txt",
     "emotions": {
-      "anger": 0.277
+      "anger": 0.277,
+      "sadness": 0.452,
+      "tenderness": 0.474
     }
   },
   {
@@ -447,6 +492,7 @@
     "reference_text": "voices/kore/ru/reference.txt",
     "emotions": {
       "anger": 0.571,
+      "joy": 0.463,
       "sadness": 0.544,
       "tenderness": 0.487
     }
@@ -464,6 +510,7 @@
       "anger": 0.381,
       "fear": 0.48,
       "joy": 0.465,
+      "sadness": 0.455,
       "tenderness": 0.487
     }
   },
@@ -511,6 +558,7 @@
     "reference_text": "voices/leda/ru/reference.txt",
     "emotions": {
       "anger": 0.583,
+      "fear": 0.563,
       "joy": 0.551,
       "sadness": 0.622,
       "tenderness": 0.691
@@ -543,6 +591,9 @@
     "reference": "voices/orus/ru/reference.flac",
     "reference_text": "voices/orus/ru/reference.txt",
     "emotions": {
+      "anger": 0.335,
+      "joy": 0.381,
+      "sadness": 0.615,
       "tenderness": 0.457
     }
   },
@@ -555,7 +606,10 @@
     "median_f0_hz": 105,
     "reference": "voices/orus/en/reference.flac",
     "reference_text": "voices/orus/en/reference.txt",
-    "emotions": {}
+    "emotions": {
+      "sadness": 0.475,
+      "tenderness": 0.481
+    }
   },
   {
     "voice": "puck",
@@ -567,6 +621,8 @@
     "reference": "voices/puck/ru/reference.flac",
     "reference_text": "voices/puck/ru/reference.txt",
     "emotions": {
+      "anger": 0.341,
+      "joy": 0.363,
       "sadness": 0.511,
       "tenderness": 0.451
     }
@@ -595,6 +651,8 @@
     "reference": "voices/pulcherrima/ru/reference.flac",
     "reference_text": "voices/pulcherrima/ru/reference.txt",
     "emotions": {
+      "anger": 0.459,
+      "joy": 0.424,
       "sadness": 0.498,
       "tenderness": 0.523
     }
@@ -623,6 +681,9 @@
     "reference": "voices/rasalgethi/ru/reference.flac",
     "reference_text": "voices/rasalgethi/ru/reference.txt",
     "emotions": {
+      "anger": 0.261,
+      "fear": 0.456,
+      "joy": 0.307,
       "tenderness": 0.51
     }
   },
@@ -635,7 +696,9 @@
     "median_f0_hz": 135,
     "reference": "voices/rasalgethi/en/reference.flac",
     "reference_text": "voices/rasalgethi/en/reference.txt",
-    "emotions": {}
+    "emotions": {
+      "anger": 0.28
+    }
   },
   {
     "voice": "sadachbia",
@@ -647,6 +710,9 @@
     "reference": "voices/sadachbia/ru/reference.flac",
     "reference_text": "voices/sadachbia/ru/reference.txt",
     "emotions": {
+      "anger": 0.278,
+      "joy": 0.355,
+      "sadness": 0.55,
       "tenderness": 0.566
     }
   },
@@ -660,6 +726,7 @@
     "reference": "voices/sadachbia/en/reference.flac",
     "reference_text": "voices/sadachbia/en/reference.txt",
     "emotions": {
+      "fear": 0.576,
       "tenderness": 0.561
     }
   },
@@ -673,6 +740,9 @@
     "reference": "voices/sadaltager/ru/reference.flac",
     "reference_text": "voices/sadaltager/ru/reference.txt",
     "emotions": {
+      "anger": 0.284,
+      "fear": 0.456,
+      "joy": 0.378,
       "tenderness": 0.56
     }
   },
@@ -702,8 +772,10 @@
     "reference": "voices/schedar/ru/reference.flac",
     "reference_text": "voices/schedar/ru/reference.txt",
     "emotions": {
+      "anger": 0.298,
       "fear": 0.48,
-      "sadness": 0.485
+      "sadness": 0.485,
+      "tenderness": 0.517
     }
   },
   {
@@ -717,7 +789,8 @@
     "reference_text": "voices/schedar/en/reference.txt",
     "emotions": {
       "anger": 0.307,
-      "joy": 0.303
+      "joy": 0.303,
+      "tenderness": 0.461
     }
   },
   {
@@ -730,6 +803,7 @@
     "reference": "voices/sulafat/ru/reference.flac",
     "reference_text": "voices/sulafat/ru/reference.txt",
     "emotions": {
+      "anger": 0.43,
       "fear": 0.455,
       "joy": 0.493,
       "sadness": 0.513,
@@ -762,6 +836,9 @@
     "reference": "voices/umbriel/ru/reference.flac",
     "reference_text": "voices/umbriel/ru/reference.txt",
     "emotions": {
+      "anger": 0.373,
+      "fear": 0.527,
+      "joy": 0.35,
       "sadness": 0.473,
       "tenderness": 0.604
     }
@@ -790,7 +867,9 @@
     "reference": "voices/vindemiatrix/ru/reference.flac",
     "reference_text": "voices/vindemiatrix/ru/reference.txt",
     "emotions": {
+      "anger": 0.427,
       "fear": 0.585,
+      "joy": 0.581,
       "sadness": 0.682,
       "tenderness": 0.722
     }
@@ -808,6 +887,7 @@
       "anger": 0.327,
       "fear": 0.607,
       "joy": 0.327,
+      "sadness": 0.468,
       "tenderness": 0.582
     }
   },
@@ -821,7 +901,9 @@
     "reference": "voices/zephyr/ru/reference.flac",
     "reference_text": "voices/zephyr/ru/reference.txt",
     "emotions": {
+      "anger": 0.476,
       "fear": 0.566,
+      "joy": 0.359,
       "sadness": 0.604,
       "tenderness": 0.708
     }
@@ -837,7 +919,10 @@
     "reference_text": "voices/zephyr/en/reference.txt",
     "emotions": {
       "anger": 0.494,
-      "joy": 0.431
+      "fear": 0.486,
+      "joy": 0.431,
+      "sadness": 0.456,
+      "tenderness": 0.544
     }
   },
   {
@@ -850,6 +935,8 @@
     "reference": "voices/zubenelgenubi/ru/reference.flac",
     "reference_text": "voices/zubenelgenubi/ru/reference.txt",
     "emotions": {
+      "anger": 0.386,
+      "fear": 0.562,
       "sadness": 0.465,
       "tenderness": 0.583
     }
@@ -865,7 +952,9 @@
     "reference_text": "voices/zubenelgenubi/en/reference.txt",
     "emotions": {
       "anger": 0.258,
-      "joy": 0.326
+      "joy": 0.326,
+      "sadness": 0.52,
+      "tenderness": 0.535
     }
   }
 ]

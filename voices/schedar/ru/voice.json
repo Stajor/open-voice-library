@@ -8,7 +8,9 @@
   "reference": "voices/schedar/ru/reference.flac",
   "reference_text": "voices/schedar/ru/reference.txt",
   "emotions": {
+    "anger": 0.298,
     "fear": 0.48,
-    "sadness": 0.485
+    "sadness": 0.485,
+    "tenderness": 0.517
   }
 }

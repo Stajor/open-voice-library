@@ -8,6 +8,8 @@
   "reference": "voices/charon/en/reference.flac",
   "reference_text": "voices/charon/en/reference.txt",
   "emotions": {
+    "anger": 0.297,
+    "joy": 0.311,
     "tenderness": 0.467
   }
 }

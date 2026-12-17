@@ -8,6 +8,9 @@
   "reference": "voices/orus/ru/reference.flac",
   "reference_text": "voices/orus/ru/reference.txt",
   "emotions": {
+    "anger": 0.335,
+    "joy": 0.381,
+    "sadness": 0.615,
     "tenderness": 0.457
   }
 }

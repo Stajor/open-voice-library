@@ -1,0 +1,14 @@
+{
+  "voice": "fenrir",
+  "name": "Fenrir",
+  "language": "en-US",
+  "gender": "male",
+  "description": "A passionate, energetic, excitable voice of an adult man, lower-medium pitch. Deep adult male voice, clearly a man.",
+  "median_f0_hz": 140,
+  "reference": "voices/fenrir/en/reference.flac",
+  "reference_text": "voices/fenrir/en/reference.txt",
+  "emotions": {
+    "anger": 0.303,
+    "tenderness": 0.457
+  }
+}

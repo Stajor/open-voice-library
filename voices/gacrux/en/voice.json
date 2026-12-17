@@ -11,6 +11,7 @@
     "anger": 0.389,
     "fear": 0.501,
     "joy": 0.33,
+    "sadness": 0.51,
     "tenderness": 0.645
   }
 }

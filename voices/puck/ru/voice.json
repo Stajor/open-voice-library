@@ -8,6 +8,8 @@
   "reference": "voices/puck/ru/reference.flac",
   "reference_text": "voices/puck/ru/reference.txt",
   "emotions": {
+    "anger": 0.341,
+    "joy": 0.363,
     "sadness": 0.511,
     "tenderness": 0.451
   }
