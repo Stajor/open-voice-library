@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping improve the voices. `main` is protected: every change goes through a pull request and needs one approving review.
+Thank you for helping improve the voices. `main` is protected: every change goes through a pull request, which a maintainer reviews and merges.
 
 ## Report a problem (no audio work needed)
 
