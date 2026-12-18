@@ -2,7 +2,7 @@
 
 A free library of **synthetic voices** for zero-shot voice cloning with [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (and other TTS models that clone a voice from a short reference clip and its transcript).
 
-- **30 voices**, each with a written description of who it sounds like.
+- **32 voices** (30 adults, a boy and a girl), each with a written description of who it sounds like.
 - **Two languages:** Russian (`ru-RU`) and American English (`en-US`) versions of every voice.
 - **Emotion references:** anger, sadness, joy, fear and tenderness clips for many voices, so a character can shout or whisper and still sound like the same person.
 - **Open license:** [CC BY 4.0](LICENSE). Use the voices in any project, including commercial audiobooks, games and videos, with attribution.
@@ -65,6 +65,7 @@ voices/<voice>/<lang>/
 | **Aoede** | female | A relaxed, natural, breezy voice of an adult woman, medium pitch. | 207 Hz | anger, fear, joy, sadness, tenderness | anger, fear, joy, sadness, tenderness |
 | **Autonoe** | female | A bright and cheerful voice of an adult woman, medium pitch. | 271 Hz | anger, fear, joy, sadness, tenderness | anger, fear, joy, sadness, tenderness |
 | **Callirrhoe** | female | A friendly and easy-going voice of an adult woman, medium pitch. | 200 Hz | anger, fear, joy, sadness, tenderness | anger, fear, joy, sadness, tenderness |
+| **Castor** | male | A bright, cheeky and energetic voice of a ten-year-old boy, high pitch, clearly a child. | 286 Hz | anger, fear, joy, sadness, tenderness | anger, fear, joy, sadness, tenderness |
 | **Charon** | male | A calm, professional, informative voice of an adult man, low pitch. | 100 Hz | anger, fear, joy, sadness, tenderness | anger, fear, joy, sadness, tenderness |
 | **Despina** | female | A smooth and gentle voice of an adult woman, medium pitch. | 183 Hz | anger, fear, joy, sadness, tenderness | anger, fear, joy, sadness, tenderness |
 | **Enceladus** | male | A soft and breathy voice of an adult man, low pitch. | 104 Hz | anger, fear, joy, sadness, tenderness | anger, fear, joy, sadness, tenderness |
@@ -75,6 +76,7 @@ voices/<voice>/<lang>/
 | **Kore** | female | A strong and firm voice of an adult woman, medium pitch. | 222 Hz | anger, fear, joy, sadness, tenderness | anger, fear, joy, sadness, tenderness |
 | **Laomedeia** | female | A positive and upbeat voice of an adult woman, high pitch. | 255 Hz | anger, fear, joy, sadness, tenderness | anger, fear, joy, sadness, tenderness |
 | **Leda** | female | A youthful and energetic voice of an adult woman, high pitch. | 324 Hz | anger, fear, joy, sadness, tenderness | anger, fear, joy, sadness, tenderness |
+| **Lyra** | female | A clear, lively and curious voice of a nine-year-old girl, high pitch, clearly a child. | 270 Hz | anger, fear, joy, sadness, tenderness | anger, fear, joy, sadness, tenderness |
 | **Orus** | male | A calm and firm voice of an adult man, lower-medium pitch. | 105 Hz | anger, fear, joy, sadness, tenderness | anger, fear, joy, sadness, tenderness |
 | **Puck** | male | An upbeat and lively voice of an adult man, medium pitch. | 154 Hz | anger, fear, joy, sadness, tenderness | anger, fear, joy, sadness, tenderness |
 | **Pulcherrima** | male | A forward and enterprising voice of an adult man, medium pitch. | 130 Hz | anger, fear, joy | anger, fear, joy, sadness, tenderness |
@@ -119,4 +121,4 @@ The voices were synthesized with Qwen3-TTS (Apache-2.0). You are responsible for
 
 ## Кратко по-русски
 
-Бесплатная библиотека синтетических голосов для клонирования в Qwen3-TTS: 30 голосов, русские и английские версии, эталоны эмоций, лицензия CC BY 4.0. Голоса созданы моделью по текстовому описанию, живых людей никто не записывал и не клонировал. Исправления — только через pull request, см. [CONTRIBUTING.md](CONTRIBUTING.md).
+Бесплатная библиотека синтетических голосов для клонирования в Qwen3-TTS: 32 голоса (30 взрослых, мальчик и девочка), русские и английские версии, эталоны эмоций, лицензия CC BY 4.0. Голоса созданы моделью по текстовому описанию, живых людей никто не записывал и не клонировал. Исправления — только через pull request, см. [CONTRIBUTING.md](CONTRIBUTING.md).

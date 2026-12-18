@@ -271,6 +271,40 @@
     }
   },
   {
+    "voice": "castor",
+    "name": "Castor",
+    "language": "ru-RU",
+    "gender": "male",
+    "description": "A bright, cheeky and energetic voice of a ten-year-old boy, high pitch, clearly a child.",
+    "median_f0_hz": 293,
+    "reference": "voices/castor/ru/reference.flac",
+    "reference_text": "voices/castor/ru/reference.txt",
+    "emotions": {
+      "anger": 0.664,
+      "fear": 0.583,
+      "joy": 0.732,
+      "sadness": 0.696,
+      "tenderness": 0.699
+    }
+  },
+  {
+    "voice": "castor",
+    "name": "Castor",
+    "language": "en-US",
+    "gender": "male",
+    "description": "A bright, cheeky and energetic voice of a ten-year-old boy, high pitch, clearly a child.",
+    "median_f0_hz": 286,
+    "reference": "voices/castor/en/reference.flac",
+    "reference_text": "voices/castor/en/reference.txt",
+    "emotions": {
+      "anger": 0.679,
+      "fear": 0.643,
+      "joy": 0.54,
+      "sadness": 0.609,
+      "tenderness": 0.683
+    }
+  },
+  {
     "voice": "charon",
     "name": "Charon",
     "language": "ru-RU",
@@ -607,6 +641,40 @@
       "joy": 0.565,
       "sadness": 0.595,
       "tenderness": 0.744
+    }
+  },
+  {
+    "voice": "lyra",
+    "name": "Lyra",
+    "language": "ru-RU",
+    "gender": "female",
+    "description": "A clear, lively and curious voice of a nine-year-old girl, high pitch, clearly a child.",
+    "median_f0_hz": 329,
+    "reference": "voices/lyra/ru/reference.flac",
+    "reference_text": "voices/lyra/ru/reference.txt",
+    "emotions": {
+      "anger": 0.62,
+      "fear": 0.497,
+      "joy": 0.604,
+      "sadness": 0.783,
+      "tenderness": 0.721
+    }
+  },
+  {
+    "voice": "lyra",
+    "name": "Lyra",
+    "language": "en-US",
+    "gender": "female",
+    "description": "A clear, lively and curious voice of a nine-year-old girl, high pitch, clearly a child.",
+    "median_f0_hz": 270,
+    "reference": "voices/lyra/en/reference.flac",
+    "reference_text": "voices/lyra/en/reference.txt",
+    "emotions": {
+      "anger": 0.757,
+      "fear": 0.659,
+      "joy": 0.664,
+      "sadness": 0.698,
+      "tenderness": 0.709
     }
   },
   {
