@@ -1,0 +1,17 @@
+{
+  "voice": "lyra",
+  "name": "Lyra",
+  "language": "ru-RU",
+  "gender": "female",
+  "description": "A clear, lively and curious voice of a nine-year-old girl, high pitch, clearly a child.",
+  "median_f0_hz": 329,
+  "reference": "voices/lyra/ru/reference.flac",
+  "reference_text": "voices/lyra/ru/reference.txt",
+  "emotions": {
+    "anger": 0.62,
+    "fear": 0.497,
+    "joy": 0.604,
+    "sadness": 0.783,
+    "tenderness": 0.721
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "voice": "castor",
+  "name": "Castor",
+  "language": "en-US",
+  "gender": "male",
+  "description": "A bright, cheeky and energetic voice of a ten-year-old boy, high pitch, clearly a child.",
+  "median_f0_hz": 286,
+  "reference": "voices/castor/en/reference.flac",
+  "reference_text": "voices/castor/en/reference.txt",
+  "emotions": {
+    "anger": 0.679,
+    "fear": 0.643,
+    "joy": 0.54,
+    "sadness": 0.609,
+    "tenderness": 0.683
+  }
+}
