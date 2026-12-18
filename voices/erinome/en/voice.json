@@ -9,6 +9,8 @@
   "reference_text": "voices/erinome/en/reference.txt",
   "emotions": {
     "anger": 0.401,
-    "joy": 0.356
+    "fear": 0.522,
+    "joy": 0.356,
+    "tenderness": 0.514
   }
 }

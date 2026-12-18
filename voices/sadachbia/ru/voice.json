@@ -9,6 +9,7 @@
   "reference_text": "voices/sadachbia/ru/reference.txt",
   "emotions": {
     "anger": 0.278,
+    "fear": 0.467,
     "joy": 0.355,
     "sadness": 0.55,
     "tenderness": 0.566

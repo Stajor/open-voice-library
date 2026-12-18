@@ -9,7 +9,9 @@
   "reference_text": "voices/charon/en/reference.txt",
   "emotions": {
     "anger": 0.297,
+    "fear": 0.479,
     "joy": 0.311,
+    "sadness": 0.458,
     "tenderness": 0.467
   }
 }

@@ -9,6 +9,9 @@
   "reference_text": "voices/fenrir/en/reference.txt",
   "emotions": {
     "anger": 0.303,
+    "fear": 0.521,
+    "joy": 0.434,
+    "sadness": 0.462,
     "tenderness": 0.457
   }
 }
